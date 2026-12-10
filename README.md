@@ -44,7 +44,7 @@
 │   CURRENT STATUS  _                                             │
 │   ──────────────                                                │
 │   ● Building full-stack projects                                |
-|   ● working                                                     │
+|   ● working to develope something interesting and useful                                                 │
 │   ● Grinding DSA and problem solving                            │
 │   ● Exploring new technologies                                  │
 │   ● Looking for harder problems to solve                        │
