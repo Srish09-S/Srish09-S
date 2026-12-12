@@ -2,8 +2,6 @@
 <p align="center"> 
 
 
-
-
   <img  src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=220&section=header&text=SRISHTI&fontSize=70&fontColor=ffffff&fontAlignY=40&desc=BUILDING%20THINGS%20THAT%20MATTER&descAlignY=62&descSize=16&animation=fadeIn"/>
 </p>
 
@@ -11,6 +9,7 @@
   <a href="https://github.com/Srish09-S">
     <img src="https://img.shields.io/badge/GITHUB-0d1117?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
+
   <a href="https://www.linkedin.com/in/srishti-shrivastava-70526033b">
     <img src="https://img.shields.io/badge/LINKEDIN-0d1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2"/>
   </a>
