@@ -49,7 +49,6 @@
 └─────────────────────────────────────────────────────────────────┘
 ```
 
-
 > **I don't want to just learn technologies.
 > I want to understand what I can build with them.**
 
@@ -64,7 +63,6 @@
 <img src="https://skillicons.dev/icons?i=cpp,js,html,css" />
 
 ### `BUILDING WITH`
-
 
 
 <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,tailwind,mongodb" />
