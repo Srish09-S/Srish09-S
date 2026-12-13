@@ -179,7 +179,7 @@ I'm constantly experimenting with new technologies, APIs, architectures and idea
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=Srish09-S&bg_color=0d1117&color=8be9fd&line=bd93f9&point=ffffff&area=true&hide_border=true"/>
 </p>
 
----
+----
 
 ## `07 / CONTRIBUTION MATRIX`
 
