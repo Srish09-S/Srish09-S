@@ -113,7 +113,7 @@ An interactive expense management dashboard with visual analytics and dynamic fi
 
 ### 🌍🌙 Chase Game
 
-**Earth vs Moon.**
+**Eart h vs Moon.**
 
 A browser game inspired by Snake mechanics where Earth continuously chases the Moon.
 
