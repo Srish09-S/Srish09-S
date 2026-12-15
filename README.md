@@ -7,7 +7,8 @@
 
 <p align="center">
   <a href="https://github.com/Srish09-S">
-    <img src="https://img.shields.io/badge/GITHUB-0d1117?style=for-the-badge&logo=github&logoColor=white"/>
+    <img
+ src="https://img.shields.io/badge/GITHUB-0d1117?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
 
   <a href="https://www.linkedin.com/in/srishti-shrivastava-70526033b">
