@@ -81,7 +81,7 @@
 <tr>
 <td width="50%">
 
-### 🚀 CITY PRAMAAN
+### 🚀 CITY PRAMAAN -
 
 **AI + Web3 Civic Accountability Platform**
 
