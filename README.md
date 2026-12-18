@@ -94,7 +94,6 @@ A civic-tech platform where infrastructure issues don't simply get reported and 
 **→ Hackathon Project**
 
 </td>
-
 <td width="50%">
 
 ### 💰 Smart Expense Tracker
