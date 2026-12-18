@@ -4,7 +4,6 @@
   <img  src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=220&section=header&text=SRISHTI&fontSize=70&fontColor=ffffff&fontAlignY=40&desc=BUILDING%20THINGS%20THAT%20MATTER&descAlignY=62&descSize=16&animation=fadeIn"/>
 </p>
 
-
 <p align="center">
   <a href="https://github.com/Srish09-S">
     <img
@@ -39,7 +38,7 @@
 │   Problem Solver    →  DSA • logic • debugging                  │
 │   Builder           →  hackathons • products • experiments      │
 │                                                                 │
-│   CURRENT STATUS  _                                             │
+│   CURRENT STATUS                                            │
 │   ──────────────                                                │
 │   ● Building full-stack projects                                |
 |   ● working to develope something interesting and useful                                                 │
