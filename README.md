@@ -184,7 +184,7 @@ I'm constantly experimenting with new technologies, APIs, architectures and idea
 
 ----
 
-## `07 / CONTRIBUTION MATRIX`
+## `07 / CONTRIBUTION `
 
 <p align="center">
   <img src="https://github.com/Srish09-S/Srish09-S/blob/output/github-contribution-grid-snake-dark.svg"/>
