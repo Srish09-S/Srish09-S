@@ -128,7 +128,7 @@ A browser game inspired by Snake mechanics where Earth continuously chases the M
 
 <td width="50%">
 
-### 🔮 More Experiments
+### 🔮 More Experiments !
 
 **Ideas → prototypes → lessons**
 
